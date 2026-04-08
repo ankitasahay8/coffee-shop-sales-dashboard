@@ -82,7 +82,7 @@ A heatmap-style matrix that shows which hours and days generate the highest sale
 
 ## 📸 Dashboard Preview
 
-![Dashboard Screenshot](dashboard.png)
+![Dashboard Screenshot](dashboard2.png)
 
 ---
 
